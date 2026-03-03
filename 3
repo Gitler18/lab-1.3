@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ru">
+    <head>
+    <meta charset="UTF-8">
+    <title>Путешествия</title>
+    <style>
+        .wrapper {
+            border: 1px solid black;
+            padding: 20px;
+            width: 800px;
+            margin: 20px auto;
+        }
+
+        .block {
+            border-bottom: 1px solid black;
+            padding-bottom: 20px;
+            margin-bottom: 20px;
+        }
+
+        .block:last-child {
+            border-bottom: none;
+        }
+    </style>
+</head>
+<body>
+
+<div class="wrapper">
+
+    <div class="block">
+        <h2>ПУТЕШЕСТВИЯ</h2>
+        <p>навигация по блокам с якорями</p>
+
+        <ul>
+            <li><a href="#country">Название страны</a></li>
+            <li><a href="#map">Карта регионов</a></li>
+            <li><a href="#description">Описание</a></li>
+            <li><a href="#weather">Погода</a></li>
+            <li><a href="#about">О нас / о стране</a></li>
+            <li><a href="#form">Форма обратной связи</a></li>
+            <li><a href="#faq">FAQ</a></li>
+            <li><a href="#contacts">Контакты</a></li>
+        </ul>
+    </div>
+
+    <div class="block" id="country">
+        <h1>НАЗВАНИЕ СТРАНЫ</h1>
+        <p>блок &lt;header&gt;</p>
+        <p>стили для заголовков h1, h2, h3</p>
+    </div>
+
+    <div class="block" id="map">
+        <h2>Карта регионов</h2>
+        <p>Кликабельное svg-изображение с возможностью выбора</p>
+        <p>+ анимация + мобилка</p>
+    </div>
+
+    <div class="block" id="description">
+        <h2>Описание</h2>
+        <p>Красиво оформленный текст</p>
+        <p>стили для блока с текстом</p>
+    </div>
+
+    <div class="block" id="weather">
+        <h2>Погода</h2>
+        <p>желательно на карте, либо прогноз по регионам/городам</p>
+        <p>блок с min-height</p>
+    </div>
+
+    <div class="block" id="about">
+        <h2>О нас/ о стране</h2>
+        <p>блок с цифрами, тезисно</p>
+        <p>стили с display:flex</p>
+    </div>
+
+    <div class="block" id="form">
+        <h2>Форма обратной связи/Задать вопрос</h2>
+        <p>форма для ввода и отправки текста</p>
+        <p>стили элементов управления</p>
+    </div>
+
+    <div class="block" id="faq">
+        <h2>FAQ</h2>
+        <p>раскрывающиеся поля</p>
+        <p>обработка раскрывашек</p>
+    </div>
+
+    <div class="block" id="contacts">
+        <h2>Контакты</h2>
+        <p>блок &lt;footer&gt;</p>
+    </div>
+
+</div>
+
+</body>
+</html>
